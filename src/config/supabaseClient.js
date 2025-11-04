@@ -1,0 +1,1 @@
+// supabase config will go here
